@@ -5,23 +5,15 @@
 A cross-platform service marketplace MVP (Uber for local jobs) built with **Expo + React Native** targeting iOS and Android. Running via Expo Web at `http://localhost:8081`.
 
 ### App Recording
-![App Auth & Dashboard Flow](app_auth_flow_1773599471639.webp)
+![App Auth & Dashboard Flow](assets/app_auth_flow_1773599471639.webp)
 
 ---
 
 ## Screenshots
 
-````carousel
-![Welcome Screen](welcome_screen_1773599509204.png)
-<!-- slide -->
-![Login Screen](login_screen_1773599538539.png)
-<!-- slide -->
-![Register Screen](register_screen_1773599529792.png)
-<!-- slide -->
-![Customer Dashboard](dashboard_screen_1773599548379.png)
-<!-- slide -->
-![Post a Job](post_job_screen_1773599562399.png)
-````
+| Welcome | Login | Register | Customer Dashboard |
+|:---:|:---:|:---:|:---:|
+| ![Welcome](assets/welcome_screen_1773599509204.png) | ![Login](assets/login_screen_1773599538539.png) | ![Register](assets/register_screen_1773599529792.png) | ![Customer Dashboard](assets/dashboard_screen_1773599548379.png) |
 
 ---
 
